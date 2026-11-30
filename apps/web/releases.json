@@ -1,61 +1,61 @@
 [
   {
-    "id": 455833405,
-    "name": "Span v0.1.0-preview.20261123.164",
-    "tag_name": "v0.1.0-preview.20261123.164",
-    "body": "# Span 0.1.0-preview.20261123.164\n\nChannel: `preview`. Source: `b0a88d7ed9153695d96f8c7dec9f4bb15cd690ba`.\n\nFoundation release. Review the known limitations below before installing.\n\n### Added\n\n- Rust workspace with separate editor core, tree-sitter syntax, ACP, and Tauri desktop crates.\n- SolidJS desktop interface with CodeMirror 6, project navigation, tabs, editor panes, and a contextual agent panel.\n- Rope-backed document operations, syntax parsing, generated Rust-to-TypeScript IPC contracts, and native file commands.\n- Agent Client Protocol transport foundation and provider configuration interfaces.\n- Branded application assets, macOS window integration, and browser interaction evidence.\n- CI and a release pipeline for nightly, preview, and gated stable installer builds.\n- Supported editor settings and custom shortcuts, Markdown and image previews, safe formatting paths, session history, and native CLI routing.\n- Material file and folder icons and SVG provider branding with vendored license and provenance records.\n- Public LSP client foundation, with native editor integration tracked separately.\n- A production website with verified manual installer links and a local release manifest for public API rate limits.\n- Agent Markdown rendering, follow-latest scrolling, queued follow-ups, resumable sessions, and subagent metadata, combined with the scoped installation and settings workflow.\n\n### Changed\n\n- Expand validated settings, keybinding controls, autosave choices, whole-workbench zoom, and the Alt+Z word-wrap action.\n- Add HTML/CSS Emmet expansion, broader Markdown fence highlighting, Copy controls, and a shared source/preview toggle.\n- Refine Go to completion and line jumps, context menus, modal focus, rounded overlay resize handles, and a Find-first search panel with Replace behind an explicit toggle.\n- Add guarded native file operations, a detached desktop launcher, and more specific ACP catalog, installation, removal, and compatibility feedback.\n\n### Fixed\n\n- Provide an explicit save fallback when formatting fails without discarding the user's edits.\n- Reconcile canceled discard requests and protect workspace transitions from stale or concurrent editor commands.\n- Derive dirty state from actual content changes, including edits reverted to their saved content.\n- Restrict numeric agent permission shortcuts to focused approval choices so normal editor typing cannot approve a request.\n- Guard late session responses from updating a newer connection and resolve the Windows user profile when HOME is unavailable.\n- Preserve Windows desktop test manifests and exact vendored SVG provenance across checkout platforms.\n\n### Known limitations\n\n- Phase 0.1 is an editor foundation. Full editor feature coverage and production readiness have not been established.\n- Native performance budgets and large-project behavior have not been verified across the release platform matrix.\n- One live provider prompt round trip has completed. Model authentication UI and a real provider edit proposal have not been verified. Broader provider integration remains incomplete.\n- The first nightly installer matrix and publication succeeded for macOS Apple Silicon, macOS Intel, Windows x64, and Linux x64. Installation checks and operating-system signing or notarization review across every target remain incomplete.\n- Preview configuration exists but has not been separately exercised. Stable publication remains gated.\n- Internal HTML5 dragging on Windows WebView2 conflicts with the enabled native external-drop handler and remains unverified or unsupported pending a platform-specific strategy.\n- New desktop work remains unreleased until its reviewed source, hosted checks, and installed behavior are recorded. In particular, automatic clean-tab LRU eviction and the application connection from Markdown Run to the real PTY backend are not complete. Folder opening still awaits a full scan, and saving still rescans.\n- The updater plugin, public-key trust configuration, signed updater manifests, and end-to-end channel switching are not implemented. Releases provide installers and checksums for manual installation.\n\n<!-- Move reviewed entries into a dated version section when preparing a stable release. -->\n\n## Changes since previous channel release\n\nNo conventional commits found in this range.\n\nInstallers and SHA-256 checksums are attached. Automatic updates are not available in Phase 0.1.\n",
-    "html_url": "https://github.com/1kentom/span/releases/tag/v0.1.0-preview.20261123.164",
+    "id": 463855502,
+    "name": "Span v0.1.0-preview.20261130.172",
+    "tag_name": "v0.1.0-preview.20261130.172",
+    "body": "# Span 0.1.0-preview.20261130.172\n\nChannel: `preview`. Source: `b0a88d7ed9153695d96f8c7dec9f4bb15cd690ba`.\n\nFoundation release. Review the known limitations below before installing.\n\n### Added\n\n- Rust workspace with separate editor core, tree-sitter syntax, ACP, and Tauri desktop crates.\n- SolidJS desktop interface with CodeMirror 6, project navigation, tabs, editor panes, and a contextual agent panel.\n- Rope-backed document operations, syntax parsing, generated Rust-to-TypeScript IPC contracts, and native file commands.\n- Agent Client Protocol transport foundation and provider configuration interfaces.\n- Branded application assets, macOS window integration, and browser interaction evidence.\n- CI and a release pipeline for nightly, preview, and gated stable installer builds.\n- Supported editor settings and custom shortcuts, Markdown and image previews, safe formatting paths, session history, and native CLI routing.\n- Material file and folder icons and SVG provider branding with vendored license and provenance records.\n- Public LSP client foundation, with native editor integration tracked separately.\n- A production website with verified manual installer links and a local release manifest for public API rate limits.\n- Agent Markdown rendering, follow-latest scrolling, queued follow-ups, resumable sessions, and subagent metadata, combined with the scoped installation and settings workflow.\n\n### Changed\n\n- Expand validated settings, keybinding controls, autosave choices, whole-workbench zoom, and the Alt+Z word-wrap action.\n- Add HTML/CSS Emmet expansion, broader Markdown fence highlighting, Copy controls, and a shared source/preview toggle.\n- Refine Go to completion and line jumps, context menus, modal focus, rounded overlay resize handles, and a Find-first search panel with Replace behind an explicit toggle.\n- Add guarded native file operations, a detached desktop launcher, and more specific ACP catalog, installation, removal, and compatibility feedback.\n\n### Fixed\n\n- Provide an explicit save fallback when formatting fails without discarding the user's edits.\n- Reconcile canceled discard requests and protect workspace transitions from stale or concurrent editor commands.\n- Derive dirty state from actual content changes, including edits reverted to their saved content.\n- Restrict numeric agent permission shortcuts to focused approval choices so normal editor typing cannot approve a request.\n- Guard late session responses from updating a newer connection and resolve the Windows user profile when HOME is unavailable.\n- Preserve Windows desktop test manifests and exact vendored SVG provenance across checkout platforms.\n\n### Known limitations\n\n- Phase 0.1 is an editor foundation. Full editor feature coverage and production readiness have not been established.\n- Native performance budgets and large-project behavior have not been verified across the release platform matrix.\n- One live provider prompt round trip has completed. Model authentication UI and a real provider edit proposal have not been verified. Broader provider integration remains incomplete.\n- The first nightly installer matrix and publication succeeded for macOS Apple Silicon, macOS Intel, Windows x64, and Linux x64. Installation checks and operating-system signing or notarization review across every target remain incomplete.\n- Preview configuration exists but has not been separately exercised. Stable publication remains gated.\n- Internal HTML5 dragging on Windows WebView2 conflicts with the enabled native external-drop handler and remains unverified or unsupported pending a platform-specific strategy.\n- New desktop work remains unreleased until its reviewed source, hosted checks, and installed behavior are recorded. In particular, automatic clean-tab LRU eviction and the application connection from Markdown Run to the real PTY backend are not complete. Folder opening still awaits a full scan, and saving still rescans.\n- The updater plugin, public-key trust configuration, signed updater manifests, and end-to-end channel switching are not implemented. Releases provide installers and checksums for manual installation.\n\n<!-- Move reviewed entries into a dated version section when preparing a stable release. -->\n\n## Changes since previous channel release\n\nNo conventional commits found in this range.\n\nInstallers and SHA-256 checksums are attached. Automatic updates are not available in Phase 0.1.\n",
+    "html_url": "https://github.com/1kentom/span/releases/tag/v0.1.0-preview.20261130.172",
     "draft": false,
     "prerelease": true,
-    "published_at": "2026-11-23T18:37:09Z",
+    "published_at": "2026-11-30T19:42:20Z",
     "assets": [
       {
-        "name": "aarch64-apple-darwin-span_0.1.0-preview.20261123.164_aarch64.dmg",
-        "browser_download_url": "https://github.com/1kentom/span/releases/download/v0.1.0-preview.20261123.164/aarch64-apple-darwin-span_0.1.0-preview.20261123.164_aarch64.dmg",
-        "size": 17593206,
-        "digest": "sha256:ffddbbf610ba71ec7b16e182c8675b91911d80cf4148a193e688fba9c0b465bf"
+        "name": "aarch64-apple-darwin-span_0.1.0-preview.20261130.172_aarch64.dmg",
+        "browser_download_url": "https://github.com/1kentom/span/releases/download/v0.1.0-preview.20261130.172/aarch64-apple-darwin-span_0.1.0-preview.20261130.172_aarch64.dmg",
+        "size": 17598497,
+        "digest": "sha256:c6f81b835cc4a49c97010cf60ee923a5c5c5f432e053e3aa875362ec20f9432e"
       },
       {
         "name": "release-notes.md",
-        "browser_download_url": "https://github.com/1kentom/span/releases/download/v0.1.0-preview.20261123.164/release-notes.md",
+        "browser_download_url": "https://github.com/1kentom/span/releases/download/v0.1.0-preview.20261130.172/release-notes.md",
         "size": 4429,
-        "digest": "sha256:83dc624d66e5bc7a1c3098b08e58cf37dddae6ed7102d2f196ff41bcc34b895d"
+        "digest": "sha256:5cfa0358480669654a57abdbb291fcc779b4b81aa9f1f2b9e00762873ab0d45f"
       },
       {
         "name": "release-plan.json",
-        "browser_download_url": "https://github.com/1kentom/span/releases/download/v0.1.0-preview.20261123.164/release-plan.json",
+        "browser_download_url": "https://github.com/1kentom/span/releases/download/v0.1.0-preview.20261130.172/release-plan.json",
         "size": 205,
-        "digest": "sha256:2477c5efd016858a2cf80ad26a3959a3c82d92a45495f1dbd14b8c60d7288228"
+        "digest": "sha256:49202ea2617ef6efe23d116d63592bb1623699fd9410a3c04289223276c19146"
       },
       {
         "name": "SHA256SUMS",
-        "browser_download_url": "https://github.com/1kentom/span/releases/download/v0.1.0-preview.20261123.164/SHA256SUMS",
+        "browser_download_url": "https://github.com/1kentom/span/releases/download/v0.1.0-preview.20261130.172/SHA256SUMS",
         "size": 830,
-        "digest": "sha256:9d48d29fe4913ec58b3b2541677369a57a34c5b58272e140bcadb6fd45a062f2"
+        "digest": "sha256:db45f52e6800a0f5bf036d8a51b7d5d61bb37f2b203ab82a7e8543eb1e97b43a"
       },
       {
-        "name": "x86_64-apple-darwin-span_0.1.0-preview.20261123.164_x64.dmg",
-        "browser_download_url": "https://github.com/1kentom/span/releases/download/v0.1.0-preview.20261123.164/x86_64-apple-darwin-span_0.1.0-preview.20261123.164_x64.dmg",
-        "size": 18458160,
-        "digest": "sha256:80c894c00a3a93a650bd656d4922c393f3a857cbfcf57eb76238c3395735086b"
+        "name": "x86_64-apple-darwin-span_0.1.0-preview.20261130.172_x64.dmg",
+        "browser_download_url": "https://github.com/1kentom/span/releases/download/v0.1.0-preview.20261130.172/x86_64-apple-darwin-span_0.1.0-preview.20261130.172_x64.dmg",
+        "size": 18463575,
+        "digest": "sha256:f3532887d9b56de72bd6d143172f33a71fcbf7284103b01d4a1c7cabde931697"
       },
       {
-        "name": "x86_64-pc-windows-msvc-span_0.1.0-preview.20261123.164_x64-setup.exe",
-        "browser_download_url": "https://github.com/1kentom/span/releases/download/v0.1.0-preview.20261123.164/x86_64-pc-windows-msvc-span_0.1.0-preview.20261123.164_x64-setup.exe",
-        "size": 12269328,
-        "digest": "sha256:2e78d35e1d8b531fe125fadb50d64498e6440e78b4ea3df103af8ef261d87ce1"
+        "name": "x86_64-pc-windows-msvc-span_0.1.0-preview.20261130.172_x64-setup.exe",
+        "browser_download_url": "https://github.com/1kentom/span/releases/download/v0.1.0-preview.20261130.172/x86_64-pc-windows-msvc-span_0.1.0-preview.20261130.172_x64-setup.exe",
+        "size": 12255608,
+        "digest": "sha256:84893b07932815b3917da840784af576fe9d70fa20869696e747645703817ed2"
       },
       {
-        "name": "x86_64-unknown-linux-gnu-span_0.1.0-preview.20261123.164_amd64.AppImage",
-        "browser_download_url": "https://github.com/1kentom/span/releases/download/v0.1.0-preview.20261123.164/x86_64-unknown-linux-gnu-span_0.1.0-preview.20261123.164_amd64.AppImage",
+        "name": "x86_64-unknown-linux-gnu-span_0.1.0-preview.20261130.172_amd64.AppImage",
+        "browser_download_url": "https://github.com/1kentom/span/releases/download/v0.1.0-preview.20261130.172/x86_64-unknown-linux-gnu-span_0.1.0-preview.20261130.172_amd64.AppImage",
         "size": 96668152,
-        "digest": "sha256:0e2c7cb2810456d17b9efd3cf2a02cc5f3dc25672d80aba43a9ab32f7d3950d2"
+        "digest": "sha256:1d94518a210c303a669b1924790391a93a427b754cdf6f29e29a473d2c150d52"
       },
       {
-        "name": "x86_64-unknown-linux-gnu-span_0.1.0-preview.20261123.164_amd64.deb",
-        "browser_download_url": "https://github.com/1kentom/span/releases/download/v0.1.0-preview.20261123.164/x86_64-unknown-linux-gnu-span_0.1.0-preview.20261123.164_amd64.deb",
-        "size": 19910948,
-        "digest": "sha256:3e345d42c6371bb093a3e79b35acb1c343f88d9378fffa6fa7844e8e974af236"
+        "name": "x86_64-unknown-linux-gnu-span_0.1.0-preview.20261130.172_amd64.deb",
+        "browser_download_url": "https://github.com/1kentom/span/releases/download/v0.1.0-preview.20261130.172/x86_64-unknown-linux-gnu-span_0.1.0-preview.20261130.172_amd64.deb",
+        "size": 19916784,
+        "digest": "sha256:18010fc3c30fb20ca88464bdd9df894018931ea066c513a8444bd60eaa2c01f8"
       }
     ]
   },
